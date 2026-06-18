@@ -21,6 +21,14 @@ public class Personagem {
 		this.poderDeAtaque = 5;
 	}
 	
+	public void receberDano(int dano) {
+		this.vida -= dano;
+		if (this.vida < 0) {
+			this.vida = 0;
+			System.out.println("Você sofreu " + dano + " de dano.");
+			System.out.println("Vida: " + this.vida);
+		}
+	}
 	
 
 }
